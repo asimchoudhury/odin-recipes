@@ -1,0 +1,101 @@
+#home-page    {
+    background-color: hsl(33, 100%, 88%);
+    background-image: url("../recipes/img/culinary.png");
+    background-attachment: fixed;
+    margin: 0px;
+}
+
+h1  {
+    font-family: Papyrus, fantasy;
+    color: hsl(3, 31%, 53%);
+    text-align: center;
+}
+
+/* ul  {
+    font-family: Papyrus, fantasy;
+    color: hsl(3, 31%, 53%);
+} */
+
+ul.nav-list   {
+    font-family: Papyrus, fantasy;
+    color: hsl(3, 31%, 53%);
+    list-style-type: none; /* Removes the bullet points */
+    margin: 0;             /* Removes outer browser spacing */
+    padding: 0;            /* Removes inner browser spacing */
+    text-align: center;    /* Centers the entire menu on the page */
+}
+
+.nav-list li  {
+    display: inline-block;
+    margin: 0 12px;
+}
+
+.nav-list a {
+    text-decoration: none;  /* Removes the default underline */
+    color: hsl(3, 31%, 53%);
+    font-family: papyrus, fantasy;
+    font-size: 16px;
+    padding: 8px 16px;     /* Makes the box around the text larger and easier to click */
+    margin: 0 auto;
+    border-radius: 4px;    /* Slightly rounds the hover background corners */
+    transition: background-color 0.3s ease; /* Makes the hover effect fade in smoothly */
+}
+
+/* Adds the hover effect */
+.nav-list a:hover   {
+    background-color: hsl(33, 100%, 88%); /* Creates a subtle light overlay box */
+}
+
+/*========================================================================================
+Styles specific for pages other then home page 
+=========================================================================================*/
+
+#other-pages {
+    background-color:#FCE4D6;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+h2, h3  {
+    font-family: Papyrus, fantasy;
+    color: hsl(3, 31%, 53%);
+}
+
+
+.recipe-img-container   {
+  max-width: 1200px;    /* Prevents the image from stretching infinitely on wide screens */
+  margin: 24px auto;    /* Centers the entire image card and separates it from the nav bar */
+  padding: 0 16px;      /* Adds a little breathing room on mobile screen edges */
+}
+
+.recipe-img {
+  width: 100%;          /* Forces the image to dynamically scale to fill its container */
+  height: 450px;        /* Sets a cinematic, fixed aspect ratio height for desktops */
+  
+  /* CRITICAL: This acts like "background-size: cover" for inline <img> tags. 
+     It crops and centers the image beautifully without squishing or stretching the food. */
+  object-fit: cover;    
+  object-position: center; /* Keeps the focal point of the dish centered */
+  
+  border-radius: 12px;  /* Smooths out sharp corners for a modern, elegant culinary blog feel */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15); /* Adds a soft drop shadow for depth */
+}
+
+/* For the home-page link at the bottom of the recipe pages */
+
+a   {
+    display: block;
+    width: fit-content;    /* 🌟 CRITICAL FIX: Shrinks the block size to match your text length */
+    text-decoration: none; /*removes the underline from the linked text */
+    color: hsl(3, 31%, 53%);
+    font-family: papyrus, fantasy;
+    font-size: 24px;
+    font-weight: 700; 
+    padding: 4px 12px;     /* Makes the box around the text larger and easier to click */
+    margin: 0 auto;
+    border-radius: 4px;    /* Slightly rounds the hover background corners */
+    transition: background-color 0.3s ease; /* Makes the hover effect fade in smoothly */
+}
+
+a:hover   {
+    background-color: hsla(32, 85%, 56%, 0.733); /* Creates a subtle light overlay box */
+}
